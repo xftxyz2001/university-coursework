@@ -1,8 +1,8 @@
 # 电子工艺实习
 
 ## 资料
-- [music.pdf](./music.pdf)
-- [ReportBook2024.pdf](./ReportBook2024.pdf)
+- [music.pdf](./1/music.pdf)
+- [ReportBook2024.pdf](./2/ReportBook2024.pdf)
 
 ---
 - [第一天](./1/)
